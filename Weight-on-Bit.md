@@ -1,6 +1,6 @@
 # Introduction
 
-Introduction goes here
+Introduction goes here. 
 
 # Calculation Approaches
 
