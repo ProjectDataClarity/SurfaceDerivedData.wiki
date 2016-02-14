@@ -11,3 +11,10 @@ This project provides metadata guidelines to enable multiple stakeholders on a d
 1. [Bit Depth](https://github.com/ProjectDataClarity/SurfaceDerivedData/wiki/Bit-Depth)
 2. [Calculated Flow In](https://github.com/ProjectDataClarity/SurfaceDerivedData/wiki/Calculated-Flow-In)
 3. [Hole Depth (Measured Depth)](https://github.com/ProjectDataClarity/SurfaceDerivedData/wiki/Hole-Depth-(Measured-Depth))
+4. [Hole Depth (True Vertical Depth)](https://github.com/ProjectDataClarity/SurfaceDerivedData/wiki/Hole-Depth-(True-Vertical-Depth))
+5. [Rate of Penetration (Depth Based)](https://github.com/ProjectDataClarity/SurfaceDerivedData/wiki/Rate-of-Penetration-(Depth-Based))
+6. [Rate of Penetration (Time Based)](https://github.com/ProjectDataClarity/SurfaceDerivedData/wiki/Rate-of-Penetration-(Time-Based))
+7. [Stick Slip Index](https://github.com/ProjectDataClarity/SurfaceDerivedData/wiki/Stick-Slip-Index)
+8. [Time to Depth Conversion](https://github.com/ProjectDataClarity/SurfaceDerivedData/wiki/Time-to-Depth-Conversion)
+9. [Weight on Bit](https://github.com/ProjectDataClarity/SurfaceDerivedData/wiki/Weight-on-Bit)
+
