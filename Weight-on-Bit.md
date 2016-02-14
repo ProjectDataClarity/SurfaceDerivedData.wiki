@@ -2,7 +2,7 @@
 
 Introduction goes here
 
-# Calculation Pitfalls
+# Calculation Approaches
 
 asdfh
 
