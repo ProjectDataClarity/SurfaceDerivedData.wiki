@@ -17,7 +17,7 @@ Rate of penetration is a calculated
 ### Metadata Required
 
 # Comparison of Various Approaches
-
+![Comparsion of ROPs derived from the three approaches](https://raw.githubusercontent.com/wiki/ProjectDataClarity/SurfaceDerivedData/Images/CompareROPs.JPG)
 
 # References
 
