@@ -5,3 +5,8 @@ Real-time data exchange amongst different stakeholders during the drilling of a 
 We focus on nine commonly used derived data quantities: bit depth, hole depth (measured depth and true vertical depth), rate of penetration (time based and depth based), weight on bit, stick slip index, calculated flow in, and time to depth conversion and identify the metadata required to fully understand them. We identify the metadata by implementing, testing, and comparing the various calculation alternatives for each of the above mentioned derived data quantities, and through discussions within, but not limited to the SPE Drilling Systems Automation Technical Sections (DSATS) Data Quality Assurance (DQA) group.  
 
 This project provides metadata guidelines to enable multiple stakeholders on a drilling project to effectively share and use derived data in real-time with confidence. 
+
+# Surface Derived Data
+
+1. [Bit Depth](https://github.com/ProjectDataClarity/SurfaceDerivedData/wiki/Bit-Depth)
+2. 
