@@ -1,8 +1,8 @@
 # Introduction
 
-Weight on Bit (WOB) is defined as a downward force applied to the drill bit. This force is applied by using weight of drill collars. To control the Weight on Bit, the drillstring is lowered by the driller and effective weight of the drillstring hanging at the travelling block decreases due to compression. This reduction in the weight of drillstring is translated to the Weight on Bit. 
+Weight on Bit (WOB) is defined as the downward force applied to the drill bit. This force is applied by using weight of drill collars. To control the Weight on Bit, the drillstring is lowered by the driller and effective weight of the drillstring hanging at the travelling block decreases due to compression. This reduction in the weight of drillstring is translated to the Weight on Bit. 
 
-Weight on Bit is essential to drilling a hole. It directly relates to the rate of penetration (ROP). When the weight on bit and rotary speed are increased, ROP should increase proportionately. 
+Weight on Bit is essential to drill a hole. It directly affects the rate of penetration (ROP). When the weight on bit and rotary speed are increased, ROP should increase proportionately. 
 
 Proper control of WOB is necessary to ensure proper drilling. If WOB is not controlled:
    * Compression of the drillstring can cause bucking of drillstring. 
