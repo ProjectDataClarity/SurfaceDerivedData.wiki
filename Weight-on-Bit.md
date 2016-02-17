@@ -28,4 +28,3 @@ Only metadata required to calculate Weight on Bit is Rigstate.
 
 # References
 
-asdfh
