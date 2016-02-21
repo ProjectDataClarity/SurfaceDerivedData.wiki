@@ -45,21 +45,13 @@ The total flow in is the sum of the outputs of the active (connected to the well
 If the individual pump is active (connected to the wellbore) then add that pumps contribution to flowIn
 
    FlowIn = 0
-
    Foreach( pump(i) in allPumps)
-
    {
-
       If (pump(i) isActive)
-
       {
-
          FlowIn = FlowIn + Flow(i)
-
       } 
-
    }
-
 
 Note:  pump efficiencies need to be determined for each individual pump or through linear algebra
 
