@@ -10,6 +10,7 @@ The equation for calculating ROP hour/foot is:
 
 
 depthIncrease_feet = blockHeight_feet(startTime)-blockHeight_feet(i);
+
 rateOfPenetration_hrperft(i) = ((time_sec(i)-startTime)/3600)/depthIncrease_feet*depthInterval_feet; 
 
 
