@@ -5,11 +5,14 @@ The calculation of flow rate from pump strokes is based on pump specifications. 
 # Calculation Approaches
 
 The first step in the calculation is to compute the volume of fluid contained in the cyclinder(s) of the pump.  A Duplex pump requires one additional piece of information, the rod diameter of the reciprocating piston.  Other pumps styles may require different specification data/metadata.
+
 Presented here are the computations for Duplex and Triplex pumps.  The fluid volume of an individual pump stroke is multiplied by the number of strokes to determine flow rate at 100% pump efficiency.  To determine real flow rates the efficiency of the pump must be determined.  Traditionally, the efficiency of the pump is expressed as a fixed number – this pump is 95% efficient.  With an independent measurement of flow in (i.e. via a Coriolis meter, a weir, wedge meter, or some device that is more accurate than a paddle meter), efficiency can be computed by calibrating the stroke counter with the flow-in measurement.  This can then be used over time to monitor pump performance/maintenance.
+
 For these calculations, US based oil-field (API?) units have been used and factored into the constants.  These include gallons per minute for flow rate and inches for the specifications of the pump parts.
+
 Finally, many rigs have multiple pumps.  Total flow-in will be the sum of the flow from each pump that contributes fluids to the wellbore.  Pumps which are used for other purposes, such as a riser, should not be included to the flow-in totals.  This requires an additional piece of metadata, a flag which states where the pumps output is going.  With an automated system, this flag can be determined by the state of a valve on the output of the pump.
 
-Duplex Pump
+## Duplex Pump
 The fluid volume of a duplex pump is determined by the liner diameter and stroke length of the piston.  The physical volume of the rod is subtracted from the overall volume of the cylinder.
 
    FlowIn  = 0.00680386 x  (2 x Liner Diameter^2  - RodDiameter^2 )  x  StrokeLength  x  PumpStrokes  x PumpEfficency
@@ -21,7 +24,7 @@ The fluid volume of a duplex pump is determined by the liner diameter and stroke
    •	PumpStrokes is in strokes/minute
    •	Efficiency is a percentage
 
-Triplex Pump
+## Triplex Pump
 The fluid volume of a trilex pump is determined by the liner diameter and stroke length of the piston. 
  
    FlowIn = 0.010206 x  LinerDiameter^2  x  StrokeLength  x  PumpStokes  x  PumpEfficiency
@@ -32,7 +35,7 @@ The fluid volume of a trilex pump is determined by the liner diameter and stroke
    •	PumpStrokes is in strokes/minute
    •	Efficiency is a percentage
 
-Total Flow In
+## Total Flow In
 The total flow in is the sum of the outputs of the active (connected to the wellbore) pumps.
    Flow(i) = Pump flow calculation for pump(i)
 
