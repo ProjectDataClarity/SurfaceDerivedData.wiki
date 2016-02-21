@@ -14,7 +14,8 @@ Note bit depth could increase or decrease depending on the rig state. For exampl
 
 # Metadata Required
 
-•	Block Height – depth change of drill strings with corresponding time of recording. 
+•	Block Height – depth change of drill strings with corresponding time of recording
+
 •	Rig State – calculation only performed in certain rig state activities
 
 # References
