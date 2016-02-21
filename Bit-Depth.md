@@ -4,7 +4,7 @@ Bit depth is the depth of the bit within borehole. It gives the position of the 
 
 # Calculation Approaches
 
-The first step to calculate bit depth is to obtain block height data. In this approach, bit depth is estimated by accumulate block height changes during different drilling activities. In this approach, bit depth is calculated when rig state is drilling, reaming, tripping in or tripping out.  
+The first step to calculate bit depth is to obtain block height data. In this approach, bit depth is estimated by accumulate block height changes during different rig activities. In this approach, bit depth is calculated when rig state is drilling, reaming, tripping in or tripping out.  
 The equation for calculating bit depth is:
 
 bitDepth_feet(i) = bitDepth_feet(i-1)+(blockHeight_feet(i-1)-blockHeight_feet(i));
