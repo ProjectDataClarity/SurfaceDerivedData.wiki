@@ -17,45 +17,58 @@ The fluid volume of a duplex pump is determined by the liner diameter and stroke
 
    FlowIn  = 0.00680386 x  (2 x Liner Diameter^2  - RodDiameter^2 )  x  StrokeLength  x  PumpStrokes  x PumpEfficency
 
-   •	FlowIn is in gallons/minute
-   •	LinerDiameter is in inches
-   •	RodDiameter is in inches
-   •	StrokeLength is in inches
-   •	PumpStrokes is in strokes/minute
-   •	Efficiency is a percentage
+	* FlowIn is in gallons/minute
+	* LinerDiameter is in inches
+	* RodDiameter is in inches
+	* StrokeLength is in inches
+	* PumpStrokes is in strokes/minute
+	* Efficiency is a percentage
+
+
 
 ## Triplex Pump
 The fluid volume of a trilex pump is determined by the liner diameter and stroke length of the piston. 
  
    FlowIn = 0.010206 x  LinerDiameter^2  x  StrokeLength  x  PumpStokes  x  PumpEfficiency
  
-   •	FlowIn is in gallons/minute
-   •	LinerDiameter is in inches
-   •	StrokeLength is in inches
-   •	PumpStrokes is in strokes/minute
-   •	Efficiency is a percentage
+	* FlowIn is in gallons/minute
+	* LinerDiameter is in inches
+	* StrokeLength is in inches
+	* PumpStrokes is in strokes/minute
+	* Efficiency is a percentage
 
 ## Total Flow In
 The total flow in is the sum of the outputs of the active (connected to the wellbore) pumps.
+
    Flow(i) = Pump flow calculation for pump(i)
 
 If the individual pump is active (connected to the wellbore) then add that pumps contribution to flowIn
+
    FlowIn = 0
+
    Foreach( pump(i) in allPumps)
+
    {
+
       If (pump(i) isActive)
+
       {
+
          FlowIn = FlowIn + Flow(i)
+
       } 
+
    }
+
 
 Note:  pump efficiencies need to be determined for each individual pump or through linear algebra
 
 
 # Metadata Required
-   •	Pump Type - pump type determines the geometry framework for the pump
-   •	Activity flag – Is the pump output going into the wellbore
-   •	Efficiency flag – Is the pump efficiency calculated/calibrated or an assumed number 
+   * Pump Type - pump type determines the geometry framework for the pump
+   * Activity flag – Is the pump output going into the wellbore
+   * Efficiency flag – Is the pump efficiency calculated/calibrated or an assumed number 
+
 
 # Digitization
 Data collection at the wellsite from each pump is generally provided via WITS0.  The data stream is a series of (value, time) data points which are nearly evenly sampled in time.  They can contain data gaps, null values, and noise.  As such, they are not suitable for direct usage.  The individual, discreet data points for pump flow (stroke counter) should therefore be converted to a continuous function, then evenly sampled at a user specified time interval for usage in calculations.
