@@ -5,9 +5,13 @@ Rate of penetration(ROP) depth based is the average length of time used to deepe
 # Calculation Approaches
 
 The first step to calculate rate of penetration depth based is to obtain block height data. In this example, depth based ROP in unit of hour per foot is showing. Equation could be manipulated to change resulting unit. Depth Interval is the unit drilled length ROP is desired to calculate over (time per depth interval). 
+
 The equation for calculating ROP hour/foot is:
+
+
 depthIncrease_feet = blockHeight_feet(startTime)-blockHeight_feet(i);
 rateOfPenetration_hrperft(i) = ((time_sec(i)-startTime)/3600)/depthIncrease_feet*depthInterval_feet; 
+
 
 where  i is the number of data entry. DepthInterval_feet is entered to be 1 for resulting hour/foot unit. 
 Note theoretically rate of penetration should not be negative since a borehole cannot be undrilled. ROP depth based during non-drilling activity is NaN. 
