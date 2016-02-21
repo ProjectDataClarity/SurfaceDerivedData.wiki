@@ -4,14 +4,22 @@ Bit depth is the depth of the bit within borehole. It gives the position of the 
 
 # Calculation Approaches
 
-asdfh
+The first step to calculate bit depth is to obtain block height data. In this approach, bit depth is estimated by accumulate block height changes during different drilling activities. In this approach, bit depth is calculated when rig state is drilling, reaming, tripping in or tripping out.  
+The equation for calculating bit depth is:
+
+bitDepth_feet(i) = bitDepth_feet(i-1)+(blockHeight_feet(i-1)-blockHeight_feet(i));
+
+where  i is the number of data entry. 
+Note bit depth could increase or decrease depending on the rig state. For example, bit depth will decrease during tripping out, and will increase during tripping in. 
 
 # Metadata Required
 
-asdfh
+•	Block Height – depth change of drill strings with corresponding time of recording. 
+•	Rig State – calculation only performed in certain rig state activities
 
 # References
 
-asdfh
+Poletto, F. B., and Francesco Miranda. Seismic while drilling: Fundamentals of drill-bit seismic for exploration. Vol. 35. 2004.
+Adam, T. B., et al. "Applied drilling engineering." SPE Textbook Series, Dallas, TX 2 (1991).
 
  
