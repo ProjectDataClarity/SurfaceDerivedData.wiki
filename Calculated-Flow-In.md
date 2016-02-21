@@ -15,7 +15,7 @@ Finally, many rigs have multiple pumps.  Total flow-in will be the sum of the fl
 ## Duplex Pump
 The fluid volume of a duplex pump is determined by the liner diameter and stroke length of the piston.  The physical volume of the rod is subtracted from the overall volume of the cylinder.
 
-   FlowIn  = 0.00680386 x  (2 x Liner Diameter^2  - RodDiameter^2 )  x  StrokeLength  x  PumpStrokes  x PumpEfficency
+   * FlowIn  = 0.00680386 x  (2 x Liner Diameter^2  - RodDiameter^2 )  x  StrokeLength  x  PumpStrokes  x PumpEfficency
 
 	* FlowIn is in gallons/minute
 	* LinerDiameter is in inches
@@ -29,7 +29,7 @@ The fluid volume of a duplex pump is determined by the liner diameter and stroke
 ## Triplex Pump
 The fluid volume of a trilex pump is determined by the liner diameter and stroke length of the piston. 
  
-   FlowIn = 0.010206 x  LinerDiameter^2  x  StrokeLength  x  PumpStokes  x  PumpEfficiency
+   * FlowIn = 0.010206 x  LinerDiameter^2  x  StrokeLength  x  PumpStokes  x  PumpEfficiency
  
 	* FlowIn is in gallons/minute
 	* LinerDiameter is in inches
@@ -44,14 +44,14 @@ The total flow in is the sum of the outputs of the active (connected to the well
 
 If the individual pump is active (connected to the wellbore) then add that pumps contribution to flowIn
 
-   FlowIn = 0
-   Foreach( pump(i) in allPumps)
-   {
-      If (pump(i) isActive)
-      {
-         FlowIn = FlowIn + Flow(i)
-      } 
-   }
+   * FlowIn = 0
+   * Foreach( pump(i) in allPumps)
+   * {
+      *    If (pump(i) isActive)
+      *    {
+         *       FlowIn = FlowIn + Flow(i)
+      *    } 
+   * }
 
 Note:  pump efficiencies need to be determined for each individual pump or through linear algebra
 
