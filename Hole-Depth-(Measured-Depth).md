@@ -7,7 +7,7 @@ Measured depth is the length of the wellbore along actual well path, or along ho
 The first step to calculate measured depth is to obtain block height data. In this approach, measured depth is estimated by accumulate block height changes during drilling activity only.  
 The equation for calculating bit depth is:
 
-HoleDepth_feet(i) = HoleDepth_feet(i-1)+(blockHeight_feet(i-1)-blockHeight_feet(i))
+MeasuredDepth_feet(i) = MeasuredDepth_feet(i-1)+(blockHeight_feet(i-1)-blockHeight_feet(i))
 
 where  i is the number of data entry. 
 Note measured depth will either increase or stay constant for each new data entry. The length of the wellbore will never decrease. 
